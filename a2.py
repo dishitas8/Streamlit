@@ -5,7 +5,7 @@ import pandas as pd
 st.title("App")
 
 # Read CSV file
-df = pd.read_csv(r"C:\Users\hp\Desktop\Python Datasets\50_Startups.csv")
+df = pd.read_csv("C:\\Users\\hp\\Desktop\\Sem 3\\dsaii\\50_Startups.csv")
 
 # Display dataset
 st.subheader("Dataset")
